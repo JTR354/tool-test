@@ -13,7 +13,7 @@ console.log("AI_MODEL:", AI_MODEL);
 const model = new ChatOpenAI({
     model: AI_MODEL,
     apiKey: API_KEY,
-    temperature: 0.7,
+    temperature: 0,
     configuration: {
         baseURL: BASE_URL
     }
